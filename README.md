@@ -40,14 +40,6 @@ class Pablo {
 | **Frameworks** | `Laravel` |
 | **Bancos de Dados** | `MySQL` , `PDO (Persistência)` |
 | **Ferramentas e Ambiente** | `Docker` , `Git` , `GitHub` , `Composer` , `Cmder` |
-
----
-
-### 🚀 Projetos em Destaque
-
-*   **🚗 [AutoDrive - Sistema de Concessionária](https://autodrive-laravel-app.onrender.com/)**
-    *   *O que é:* Aplicação completa para gerenciamento de estoque de veículos rodando em **Laravel 11**.
-    *   *Destaques:* Hospedado ao vivo na plataforma **Render**, possui sistema de login/senha para CRUD, Form Requests dedicados, e rotinas de zelo de armazenamento de imagens; para acessar: (login: admin@autodrive.com / senha: senha123)
       
 ---
 
